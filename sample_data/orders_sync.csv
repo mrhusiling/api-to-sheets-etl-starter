@@ -1,0 +1,4 @@
+﻿order_id,customer_name,email,order_date,amount_usd,status
+ORD-70**,Jo** D**,jo**@ac**.co,2026-12-10,1200.0,paid
+ORD-7012,Sa** Sm***,sa**@no*******.io,2026-12-11,850.0,fulfilled
+ORD-7013,Al** Ch**,al**@bl******.dev,2026-12-12,2400.5,paid
